@@ -1,4 +1,6 @@
 
 Interesting images:
+
 * Network Services:
-** cturra/ntp - NTP service.
+
+ * cturra/ntp - NTP service.
