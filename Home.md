@@ -8,4 +8,6 @@ Major Sections:
 * Routing
 * Security
 
+Pending projects:
+* Generate yaml from device-types and module-types in a netbox instance.
 
